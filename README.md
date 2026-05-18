@@ -52,8 +52,8 @@ CPU with AVX2
 
 [1] Peter Gray and Stephen K. Scott (1990)\
 Chemical Oscillations and Instabilities: Non-linear Chemical Kinetics.\
-International Series of Monographs on Chemistry.\
+International Series of Monographs on Chemistry.
 
 [2] John E. Pearson (1993)\
 Science, New Series, Vol. 261, No. 5118\
-Complex Patterns in a Simple System\
+Complex Patterns in a Simple System
