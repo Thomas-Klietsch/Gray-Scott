@@ -45,6 +45,7 @@ Examples with random growth seeds (SeededGlyph() in main.cpp), and increased con
 ##### Requirement
 
 C++20
+
 CPU with AVX2
 
 ##### Notes
