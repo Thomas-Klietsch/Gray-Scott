@@ -38,6 +38,7 @@ Results for 40k and 100k iterations (raw data output):
 ![40k result](/bin/output_40k.png)![100k result](/bin/output_100k.png)
 
 Examples with random growth seeds (SeededGlyph() in main.cpp), and increased contrast:
+
 ![Seed = 1115807737](/bin/1115807737.png)![Seed = 1688804253](/bin/1688804253.png)![Seed = 184289529](/bin/184289529.png)![Seed = 271556917](/bin/271556917.png)
 
 ![Seed = 3141592654_, scalar = 0.5](/bin/3141592654_0.5.png)![Seed = 495473109](/bin/495473109.png)![Seed = 943088287](/bin/943088287.png)![Seed = 995678360](/bin/995678360.png)
