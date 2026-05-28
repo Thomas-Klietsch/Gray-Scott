@@ -13,6 +13,7 @@ $\frac{\partial v}{\partial t}=d_v\nabla^2v+uv^2-v(f+k)$
 Solving using explicit Euler (fast, but less accurate):
 
 $u = u + d_t \frac{\partial u}{\partial t}$
+
 $v = v + d_t \frac{\partial v}{\partial t}$
 
 ##### Usage
